@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Jethro 🎉</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+</head>
+
+<body>
+
+<div class="overlay">
+
+    <h1>🎂 Happy Birthday 🎂</h1>
+    <h1>JayFresh</h1>
+    
+
+    <img src="photo1.jpg" class="profile">
+
+    <p class="message">
+        Thank you for celebrating with me.
+        Your prayers, wishes and kind words mean a lot to me ❤️
+    </p>
+
+    <div class="wish-box">
+
+        <input
+        type="text"
+        id="name"
+        placeholder="Your Name">
+
+        <textarea
+        id="wish"
+        placeholder="Write your birthday wish..."></textarea>
+
+        <button onclick="sendWish()">
+            Send Wish ❤️
+        </button>
+
+    </div>
+
+    <h2>Birthday Wishes</h2>
+
+    <div id="wishList"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
